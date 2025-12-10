@@ -1,4 +1,5 @@
-# Totem Scope — diagnostics tool for Gen2 Zero motorcycles
+# Totem Scope
+Diagnostics tool for Gen2 Zero motorcycles
 
 ## Operation
 See the [Operational details](https://lornelochstravaigers.wordpress.com/totem_scope/) page for usage and documentation.
