@@ -1,17 +1,11 @@
-Totem Scope — diagnostics tool for Gen2 Zero motorcycles
---------------------------------------------------------
+# Totem Scope — diagnostics tool for Gen2 Zero motorcycles
 
-Operation:
+## Operation
+See the [Operational details](https://lornelochstravaigers.wordpress.com/totem_scope/) page for usage and documentation.
 
-Details in https://lornelochstravaigers.wordpress.com/totem_scope/
+## Executable
+[Download the latest release](../../releases) (Android APK file).
 
-
-Executable:
-
-Download the latest release from the Releases page (android apk file)
-
-
-Version History:
-
-v1.8
+## Version History
+v1.8  
 - git baseline
